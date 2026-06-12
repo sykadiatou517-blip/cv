@@ -11,10 +11,10 @@ function App() {
       <header className="cv-header">
         <div className="cv-avatar">AD</div>
         <div className="cv-identite">
-          <h1>Aïssata Diarra</h1>
+          <h1>Kadiatou Sy</h1>
           <p className="cv-titre">Étudiante en Licence Informatique</p>
           <p className="cv-contact">
-            Bamako, Mali · aissata.diarra@exemple.com · +223 00 00 00 00
+            Bamako, Mali · Kadiatou.Sy@exemple.com · +223 00 00 00 00
           </p>
         </div>
       </header>
